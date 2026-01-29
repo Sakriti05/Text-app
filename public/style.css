@@ -1,0 +1,18 @@
+body{
+    margin-left: 20px;
+}
+.chat{
+    background-color: antiquewhite;
+    padding: 20px;
+    border-radius: 16px;
+    display: inline-block;
+}
+
+.message{
+    background-color: rgb(84, 163, 137);
+    color: thistle;
+    padding: 10px;
+    border-radius: 16px;
+}
+
+/* // rest are based on quora's context like edit update delete etc */
